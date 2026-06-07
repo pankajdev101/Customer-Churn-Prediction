@@ -3,7 +3,7 @@
 ## Tools Used
 - SQL
 - Python
-
+- ML 
 ## Project Goal
 Predict customers who are likely to leave the company.
 
